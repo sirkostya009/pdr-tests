@@ -43,6 +43,25 @@
 	"shortcuts": [
 		{
 			"name": "Пробний екзамен",
+			"icons": [
+				{
+					"src": "/icon-random.svg",
+					"type": "image/svg+xml",
+					"sizes": "any"
+				},
+				{
+					"src": "/icon-random-maskable.svg",
+					"type": "image/svg+xml",
+					"sizes": "any",
+					"purpose": "maskable"
+				},
+				{
+					"src": "/icon-random-maskable-192.png",
+					"type": "image/png",
+					"sizes": "192x192",
+					"purpose": "maskable"
+				}
+			],
 			"url": "/random"
 		}
 	]
